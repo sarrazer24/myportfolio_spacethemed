@@ -10,6 +10,7 @@ export { bloomAndCare } from "./data/bloomAndCare";
 export { educare } from "./data/educare";
 export { arfa } from "./data/arfa";
 export { jobSkillsGapAnalysis } from "./data/job-skills-gap-analysis";
+export { indirectPromptInjection } from "./data/indirect-prompt-injection";
 
 import { aiColorization } from "./data/aiColorization";
 import { arfa } from "./data/arfa";
@@ -21,8 +22,10 @@ import { jobSkillsGapAnalysis } from "./data/job-skills-gap-analysis";
 import { lektura } from "./data/lektura";
 import { smartNotesGenerator } from "./data/smartNotesGenerator";
 import { deepGuard } from "./data/deepguard";
+import { indirectPromptInjection } from "./data/indirect-prompt-injection";
 
 export const projects = [
+  indirectPromptInjection,
   gensign,
   deepGuard,
   smartNotesGenerator,
