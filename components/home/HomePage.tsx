@@ -2,9 +2,6 @@ import { getPosts } from "@/lib/posts"
 import HeroSection from "@/components/home/sections/HeroSection"
 import OverviewSection from "@/components/home/sections/OverviewSection"
 import ProjectsSection from "@/components/home/sections/ProjectsSection"
-import ToolkitSection from "@/components/home/sections/ToolkitSection"
-import CertificatesSection from "@/components/home/sections/CertificatesSection"
-import CommunitySection from "@/components/home/sections/CommunitySection"
 import LatestNoteSection from "@/components/home/sections/LatestNoteSection"
 
 export default function HomePage() {
@@ -15,9 +12,6 @@ export default function HomePage() {
       <HeroSection />
       <OverviewSection />
       <ProjectsSection />
-      <ToolkitSection />
-      <CertificatesSection />
-      <CommunitySection />
       <LatestNoteSection latestPost={latestPost} />
     </main>
   )

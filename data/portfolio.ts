@@ -2,22 +2,27 @@ export const researchInterests = [
   {
     title: "AI Security and Safety",
     description:
-      "Exploring how AI systems can be made safer and more reliable, with a focus on vulnerabilities, adversarial attacks, and potential misuse.",
+      "I explore AI vulnerabilities, adversarial attacks, potential misuse, and how evaluations reveal safety gaps.",
   },
   {
     title: "Large Language Models",
     description:
-      "Understanding how LLMs behave, evaluating their capabilities and limitations, and exploring ways to make them more reliable.",
+      "I study how LLMs behave, evaluating their capabilities and limitations and testing methods that change their behavior.",
+  },
+  {
+    title: "Mechanistic Interpretability",
+    description:
+      "I study how internal representations and model features relate to behavior, with a focus on understanding and steering AI systems.",
   },
   {
     title: "Natural Language Processing",
     description:
-      "Exploring methods that enable machines to understand, process, and generate human language.",
+      "I explore methods that enable machines to understand, process, and generate human language.",
   },
   {
     title: "Cybersecurity",
     description:
-      "Building an understanding of security principles and attack techniques relevant to identifying and addressing vulnerabilities in AI systems.",
+      "I study security principles and attack techniques relevant to identifying and addressing vulnerabilities in AI systems.",
   },
 ]
 

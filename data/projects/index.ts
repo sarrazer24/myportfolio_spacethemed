@@ -10,6 +10,7 @@ export { educare } from "./educare";
 export { arfa } from "./arfa";
 export { jobSkillsGapAnalysis } from "./job-skills-gap-analysis";
 export { indirectPromptInjection } from "./indirect-prompt-injection";
+export { reinsMini } from "./reins-mini";
 
 import { aiColorization } from "./ai-colorization";
 import { arfa } from "./arfa";
@@ -22,9 +23,11 @@ import { lektura } from "./lektura";
 import { smartNotesGenerator } from "./smart-notes-generator";
 import { deepGuard } from "./deepguard";
 import { indirectPromptInjection } from "./indirect-prompt-injection";
+import { reinsMini } from "./reins-mini";
 
 export const projects = [
   indirectPromptInjection,
+  reinsMini,
   gensign,
   deepGuard,
   smartNotesGenerator,

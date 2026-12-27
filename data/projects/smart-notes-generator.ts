@@ -3,12 +3,12 @@ import type { Project } from "./types";
 export const smartNotesGenerator: Project = {
   title: "Smart Notes Generator",
   slug: "smart-notes-generator",
-  subtitle: "Natural Language Processing",
+  subtitle: "Speech-to-Text and Summarization",
   description:
-    "A two-stage NLP pipeline that turns an audio recording into a short written summary, using Whisper for speech recognition and BART for abstractive summarization. It is deployed as a Streamlit web app.",
+    "A Whisper speech-to-text and BART summarization pipeline, deployed with Streamlit.",
   featured: false,
   category: "AI",
-  tags: ["Python", "NLP", "Speech Recognition", "Whisper", "BART", "Streamlit"],
+  tags: ["Python", "Whisper", "BART", "Streamlit"],
   github: "https://github.com/sidsara/Smart-Notes-Generator",
   links: [
     { label: "Live demo", href: "https://smart-notes-generator.streamlit.app" },

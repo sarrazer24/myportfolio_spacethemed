@@ -14,7 +14,7 @@ export default function OverviewSection() {
         <div className="space-y-3 text-sm leading-relaxed text-gray-600 dark:text-gray-300">
           <p>
             I’m interested in understanding how AI systems behave, where they
-            fall short, and how we can make them more reliable and secure.
+            fall short, and how I can test and evaluate those failures.
           </p>
           <p>
             Beyond technical work, I enjoy exploring new ideas, learning
@@ -94,6 +94,9 @@ export default function OverviewSection() {
             </article>
           ))}
         </div>
+        <p className="mt-3 text-xs font-semibold text-cocoa-700">
+          I’m interested in research and engineering opportunities in AI.
+        </p>
       </div>
     </section>
   )
