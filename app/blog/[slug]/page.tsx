@@ -3,7 +3,7 @@ import { notFound } from "next/navigation"
 import type { Metadata } from "next"
 import { MDXRemote } from "next-mdx-remote/rsc"
 import remarkGfm from "remark-gfm"
-import SiteShell from "@/components/SiteShell"
+import SiteShell from "@/components/layout/SiteShell"
 import { getPost, getPosts } from "@/lib/posts"
 
 export function generateStaticParams() { return getPosts().filter((post) => post.content).map((post) => ({ slug: post.slug })) }

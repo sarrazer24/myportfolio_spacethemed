@@ -1,5 +1,3 @@
-import { Mic } from "lucide-react";
-
 import type { Project } from "./types";
 
 export const smartNotesGenerator: Project = {
@@ -8,9 +6,6 @@ export const smartNotesGenerator: Project = {
   subtitle: "Natural Language Processing",
   description:
     "A two-stage NLP pipeline that turns an audio recording into a short written summary, using Whisper for speech recognition and BART for abstractive summarization. It is deployed as a Streamlit web app.",
-  image: null,
-  icon: Mic,
-  accent: "cocoa",
   featured: false,
   category: "AI",
   tags: ["Python", "NLP", "Speech Recognition", "Whisper", "BART", "Streamlit"],

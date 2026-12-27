@@ -1,24 +1,22 @@
 import Link from "next/link"
 import { ArrowRight } from "lucide-react"
+import { f1Simulator, gensign, smartNotesGenerator } from "@/data/projects"
 
 const featuredProjects = [
   {
-    title: "GenSign",
+    project: gensign,
     description: "Research-oriented text-to-sign-language generation using NLP, diffusion models, cross-attention, and pose-based motion.",
     tags: "Python · PyTorch · NLP",
-    href: "/projects/gensign",
   },
   {
-    title: "Smart Notes Generator",
+    project: smartNotesGenerator,
     description: "An AI application that turns educational content into structured notes and helps learners extract important information.",
     tags: "Python · LLM · Machine Learning",
-    href: "/projects/smart-notes-generator",
   },
   {
-    title: "What If? F1 Simulator",
+    project: f1Simulator,
     description: "A data science project using historical racing data, statistical analysis, simulation, and interactive visualizations.",
     tags: "Python · Statistics · Visualization",
-    href: "/projects/what-if-f1-simulator",
   },
 ]
 
@@ -37,16 +35,16 @@ export default function ProjectsSection() {
         </Link>
       </div>
       <div className="grid gap-3 md:grid-cols-3">
-        {featuredProjects.map((project) => (
+        {featuredProjects.map(({ project, description, tags }) => (
           <Link
-            key={project.title}
-            href={project.href}
+            key={project.slug}
+            href={`/projects/${project.slug}`}
             className="rounded-xl border border-cocoa-700/15 bg-white/45 p-4 transition-colors hover:border-cocoa-500/50 hover:bg-white/70 dark:bg-white/[0.04] dark:hover:bg-white/[0.08]"
           >
             <h3 className="text-sm font-semibold text-gray-900">{project.title}</h3>
-            <p className="mt-2 text-xs leading-relaxed text-gray-600">{project.description}</p>
+            <p className="mt-2 text-xs leading-relaxed text-gray-600">{description}</p>
             <p className="mt-3 text-[10px] font-semibold uppercase tracking-[0.12em] text-cocoa-600">
-              {project.tags}
+              {tags}
             </p>
           </Link>
         ))}

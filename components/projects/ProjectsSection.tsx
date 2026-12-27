@@ -4,8 +4,8 @@ import { useMemo, useState } from "react";
 import { motion } from "framer-motion";
 import { Search } from "lucide-react";
 
-import { ProjectCard } from "./projects/ProjectCard";
-import { type ProjectCategory, projects } from "./projects/projectData";
+import { ProjectCard } from "./ProjectCard";
+import { type ProjectCategory, projects } from "@/data/projects";
 
 export default function ProjectsSection() {
   const [category, setCategory] = useState<ProjectCategory | "All">("All");

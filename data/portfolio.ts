@@ -48,5 +48,3 @@ export const experience = [
     detail: "",
   },
 ];
-
-export const hackathons = ["Forsatic", "AlphaAI (3rd edition)", "DevFest Algiers 2024"]

@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-
 import ProjectDetailView from "@/components/projects/ProjectDetailView";
-import { jobSkillsGapAnalysis } from "@/components/sections/projects/projectData";
+import { getProjectMetadata } from "@/lib/project-metadata";
+import { jobSkillsGapAnalysis } from "@/data/projects";
 
-export const metadata: Metadata = {
-  title: "Job Skills Extraction & Gap Analysis - Khayra Sarra Zerguerras",
-  description: jobSkillsGapAnalysis.description,
-};
+export const metadata = getProjectMetadata(jobSkillsGapAnalysis);
 
 export default function JobSkillsGapAnalysisPage() {
   return <ProjectDetailView project={jobSkillsGapAnalysis} />;

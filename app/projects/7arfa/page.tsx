@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-
 import ProjectDetailView from "@/components/projects/ProjectDetailView";
-import { arfa } from "@/components/sections/projects/projectData";
+import { getProjectMetadata } from "@/lib/project-metadata";
+import { arfa } from "@/data/projects";
 
-export const metadata: Metadata = {
-  title: "7arfa - Khayra Sarra Zerguerras",
-  description: arfa.description,
-};
+export const metadata = getProjectMetadata(arfa);
 
 export default function ArfaPage() {
   return <ProjectDetailView project={arfa} />;

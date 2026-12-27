@@ -26,12 +26,20 @@ server starts.
 ## Project structure
 
 ```text
-app/                 Routes, layouts, and the contact API route
-components/          Shared site, homepage, section, blog, and UI components
+app/                 App Router pages, API routes, metadata, and global styles
+assets/fonts/        Font files used to render social preview images
+components/
+  blog/              Blog listing and post components
+  home/              Homepage and its page-specific sections
+  layout/            Shared site shell, navigation, footer, and star game
+  projects/          Project listing and detail components
+  sections/          Route-specific certificates and contact sections
+  ui/                Reusable interface primitives
 config/              Site-wide navigation and social-link configuration
 content/posts/       Published blog posts rendered as MDX
-lib/                  Content loaders and shared utilities
-public/               Static images, logos, icons, and downloadable files
+data/                Portfolio, project, and certificate content
+lib/                 Content loaders, metadata image generation, and utilities
+public/              Static images, logos, icons, and downloadable files
 ```
 
 ### Adding a blog post

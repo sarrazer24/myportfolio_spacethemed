@@ -1,5 +1,3 @@
-import { Brain } from "lucide-react";
-
 import type { Project } from "./types";
 
 export const aiColorization: Project = {
@@ -8,9 +6,6 @@ export const aiColorization: Project = {
   subtitle: "Computer Vision",
   description:
     "A Deep Learning course project that explores conditional GANs for automatic grayscale-to-color image translation using the COCO dataset.",
-  image: null,
-  icon: Brain,
-  accent: "cocoa",
   featured: true,
   category: "AI",
   tags: ["Python", "Computer Vision", "Deep Learning", "GANs", "PyTorch"],

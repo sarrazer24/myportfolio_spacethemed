@@ -1,6 +1,6 @@
-import HomeCompact from "@/components/HomeCompact"
-import SiteShell from "@/components/SiteShell"
+import HomePage from "@/components/home/HomePage"
+import SiteShell from "@/components/layout/SiteShell"
 
 export default function SpacePortfolio() {
-  return <SiteShell><HomeCompact /></SiteShell>
+  return <SiteShell><HomePage /></SiteShell>
 }

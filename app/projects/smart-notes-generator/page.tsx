@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-
 import ProjectDetailView from "@/components/projects/ProjectDetailView";
-import { smartNotesGenerator } from "@/components/sections/projects/projectData";
+import { getProjectMetadata } from "@/lib/project-metadata";
+import { smartNotesGenerator } from "@/data/projects";
 
-export const metadata: Metadata = {
-  title: "Smart Notes Generator - Khayra Sarra Zerguerras",
-  description: smartNotesGenerator.description,
-};
+export const metadata = getProjectMetadata(smartNotesGenerator);
 
 export default function SmartNotesGeneratorPage() {
   return <ProjectDetailView project={smartNotesGenerator} />;

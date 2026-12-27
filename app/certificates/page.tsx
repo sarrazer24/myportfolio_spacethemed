@@ -1,5 +1,5 @@
 import type { Metadata } from "next"
-import SiteShell from "@/components/SiteShell"
+import SiteShell from "@/components/layout/SiteShell"
 import CertificatesSection from "@/components/sections/CertificatesSection"
 
 export const metadata: Metadata = {

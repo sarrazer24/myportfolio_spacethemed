@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
-import SiteShell from "@/components/SiteShell"
-import ProjectsSection from "@/components/sections/ProjectsSection"
+import SiteShell from "@/components/layout/SiteShell"
+import ProjectsSection from "@/components/projects/ProjectsSection"
 
 export const metadata: Metadata = {
   title: "Projects - Khayra Sarra Zerguerras",

@@ -2,11 +2,13 @@
 import fs from "node:fs"
 import path from "node:path"
 import matter from "gray-matter"
+import { postCategories } from "@/data/post-categories"
+import type { PostCategory } from "@/data/post-categories"
 
 const DIR = path.join(process.cwd(), "content", "posts")
 
-export const postCategories = ["All", "Tech & AI", "Photography", "Life & Vlogs"] as const
-export type PostCategory = (typeof postCategories)[number]
+export { postCategories }
+export type { PostCategory }
 
 export type Post = {
   slug: string
@@ -22,6 +24,20 @@ export type Post = {
 
 const registry: Omit<Post, "content">[] = [
 
+  {
+  slug: "indirect-prompt-injection",
+  title: "Can an email give your AI assistant orders?",
+  summary: "What I read, built and learned while testing indirect prompt injection on a tool-using agent.",
+  date: "2026-12-27",
+  category: "Tech & AI",
+  tags: [
+    "Indirect Prompt Injection",
+    "AI Safety",
+    "LLM Agents",
+    "Security"
+  ],
+  platform: "Portfolio",
+},
   {
   slug: "reins-mini",
   title: "Can You Steer a Language Model Into Refusing? Reproducing REINS",

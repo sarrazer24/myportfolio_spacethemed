@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-
 import ProjectDetailView from "@/components/projects/ProjectDetailView";
-import { educare } from "@/components/sections/projects/projectData";
+import { getProjectMetadata } from "@/lib/project-metadata";
+import { educare } from "@/data/projects";
 
-export const metadata: Metadata = {
-  title: "Educare - Khayra Sarra Zerguerras",
-  description: educare.description,
-};
+export const metadata = getProjectMetadata(educare);
 
 export default function EducarePage() {
   return <ProjectDetailView project={educare} />;

@@ -1,5 +1,3 @@
-import { ShieldCheck } from "lucide-react";
-
 import type { Project } from "./types";
 
 export const deepGuard: Project = {
@@ -8,9 +6,6 @@ export const deepGuard: Project = {
   subtitle: "Cybersecurity",
   description:
     "A machine learning system that classifies URLs as benign, phishing, malware, spam or defacement from 79 lexical features. We compared 11 algorithms across five scenarios and built a Flask API and web dashboard for scanning URLs.",
-  image: null,
-  icon: ShieldCheck,
-  accent: "cocoa",
   featured: false,
   category: "AI",
   tags: ["Python", "Machine Learning", "Cybersecurity", "Scikit-learn", "XGBoost", "Flask"],

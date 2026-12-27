@@ -3,9 +3,8 @@
 import Link from "next/link"
 import { useState } from "react"
 import { ExternalLink, Search } from "lucide-react"
+import { postCategories } from "@/data/post-categories"
 import type { Post, PostCategory } from "@/lib/posts"
-
-const postCategories = ["All", "Tech & AI", "Photography", "Life & Vlogs"] as const
 
 function PostCard({ post }: { post: Post }) {
   const content = (

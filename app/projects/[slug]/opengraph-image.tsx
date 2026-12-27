@@ -1,6 +1,6 @@
 import { notFound } from "next/navigation"
 import { createOgImage } from "@/lib/og-image"
-import { projects } from "@/components/sections/projects/projectData"
+import { projects } from "@/data/projects"
 
 export const runtime = "nodejs"
 export const size = { width: 1200, height: 630 }

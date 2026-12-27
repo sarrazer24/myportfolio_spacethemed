@@ -1,6 +1,6 @@
 import { Camera } from "lucide-react"
 import { siteConfig } from "@/config/site"
-import { experience, researchInterests } from "@/lib/portfolio-data"
+import { experience, researchInterests } from "@/data/portfolio"
 
 export default function OverviewSection() {
   return (

@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-
 import ProjectDetailView from "@/components/projects/ProjectDetailView";
-import { lektura } from "@/components/sections/projects/projectData";
+import { getProjectMetadata } from "@/lib/project-metadata";
+import { lektura } from "@/data/projects";
 
-export const metadata: Metadata = {
-  title: "Lektura - Khayra Sarra Zerguerras",
-  description: lektura.description,
-};
+export const metadata = getProjectMetadata(lektura);
 
 export default function LekturaPage() {
   return <ProjectDetailView project={lektura} />;

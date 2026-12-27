@@ -1,4 +1,3 @@
-import { Network } from "lucide-react";
 import type { Project } from "./types";
 
 export const jobSkillsGapAnalysis: Project = {
@@ -7,9 +6,6 @@ export const jobSkillsGapAnalysis: Project = {
   subtitle: "Unsupervised Learning & Data Mining",
   description:
     "A skills gap analyzer built on 2.88M merged job postings: association rule mining finds skills that co-occur and MiniBatch K-Means groups postings into job families. A Streamlit and FastAPI app turns these results into skill-gap and learning-path suggestions.",
-  image: null,
-  icon: Network,
-  accent: "cocoa",
   featured: false,
   category: "AI",
   tags: [

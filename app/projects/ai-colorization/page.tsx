@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-
 import ProjectDetailView from "@/components/projects/ProjectDetailView";
-import { aiColorization } from "@/components/sections/projects/projectData";
+import { getProjectMetadata } from "@/lib/project-metadata";
+import { aiColorization } from "@/data/projects";
 
-export const metadata: Metadata = {
-  title: "AI Colorization - Khayra Sarra Zerguerras",
-  description: aiColorization.description,
-};
+export const metadata = getProjectMetadata(aiColorization);
 
 export default function AiColorizationPage() {
   return <ProjectDetailView project={aiColorization} />;

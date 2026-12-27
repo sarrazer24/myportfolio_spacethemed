@@ -1,25 +1,12 @@
 import Link from "next/link";
 
-import SiteShell from "@/components/SiteShell";
-import type { Project } from "@/components/sections/projects/data/types";
-
-const defaultSections = (project: Project) => [
-  {
-    heading: "Problem",
-    body: `This project focused on solving a real-world challenge around ${project.category.toLowerCase()} systems, combining user needs, technical constraints, and practical delivery requirements into a working product or research prototype.`,
-  },
-  {
-    heading: "Approach",
-    body: `I designed and built the solution using ${project.tags.join(", ")}, balancing product thinking, system architecture, and iterative experimentation to turn the idea into a usable outcome.`,
-  },
-  {
-    heading: "Impact",
-    body: "The result is a project that demonstrates applied software engineering, AI/data-driven problem solving, and a strong focus on user value, maintainability, and measurable outcomes.",
-  },
-];
+import ReportVisuals from "@/components/projects/ReportVisuals";
+import SiteShell from "@/components/layout/SiteShell";
+import { getDefaultProjectDetailSections } from "@/components/projects/project-detail-sections";
+import type { Project } from "@/data/projects";
 
 export default function ProjectDetailView({ project }: { project: Project }) {
-  const sections = project.detailSections ?? defaultSections(project);
+  const sections = project.detailSections ?? getDefaultProjectDetailSections(project);
 
   return (
     <SiteShell>
@@ -49,6 +36,14 @@ export default function ProjectDetailView({ project }: { project: Project }) {
           </p>
 
           <div className="mt-8 flex flex-wrap gap-3">
+            <a
+              href={project.github}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="rounded-full border border-cocoa-500/40 bg-cocoa-500/10 px-4 py-2 text-sm font-medium text-cocoa-200 transition-colors hover:bg-cocoa-500/20"
+            >
+              View GitHub
+            </a>
             {project.links?.map((link) => (
               <a
                 key={link.href}
@@ -60,15 +55,6 @@ export default function ProjectDetailView({ project }: { project: Project }) {
                 {link.label}
               </a>
             ))}
-
-            <a
-              href={project.github}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="rounded-full border border-cocoa-500/40 bg-cocoa-500/10 px-4 py-2 text-sm font-medium text-cocoa-200 transition-colors hover:bg-cocoa-500/20"
-            >
-              View GitHub
-            </a>
             <Link
               href="/projects"
               className="rounded-full border border-gray-700 bg-gray-900/70 px-4 py-2 text-sm font-medium text-gray-200 transition-colors hover:border-gray-500"
@@ -84,7 +70,8 @@ export default function ProjectDetailView({ project }: { project: Project }) {
               <h2 className="mb-3 text-2xl font-semibold text-cocoa-300">
                 {section.heading}
               </h2>
-              <p className="leading-relaxed text-gray-300">{section.body}</p>
+              <p className="whitespace-pre-line leading-relaxed text-gray-300">{section.body}</p>
+              <ReportVisuals section={section} />
             </section>
           ))}
         </div>

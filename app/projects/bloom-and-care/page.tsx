@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-
 import ProjectDetailView from "@/components/projects/ProjectDetailView";
-import { bloomAndCare } from "@/components/sections/projects/projectData";
+import { getProjectMetadata } from "@/lib/project-metadata";
+import { bloomAndCare } from "@/data/projects";
 
-export const metadata: Metadata = {
-  title: "Bloom & Care - Khayra Sarra Zerguerras",
-  description: bloomAndCare.description,
-};
+export const metadata = getProjectMetadata(bloomAndCare);
 
 export default function BloomAndCarePage() {
   return <ProjectDetailView project={bloomAndCare} />;

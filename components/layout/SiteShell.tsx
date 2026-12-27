@@ -1,9 +1,9 @@
 "use client"
 
 import type { ReactNode } from "react"
-import Navbar from "@/components/sections/Navbar"
-import FooterSection from "@/components/sections/FooterSection"
-import StarsGame from "@/components/StarsGame"
+import Navbar from "@/components/layout/Navbar"
+import FooterSection from "@/components/layout/FooterSection"
+import StarsGame from "@/components/layout/StarsGame"
 
 export default function SiteShell({ children }: { children: ReactNode }) {
   return (

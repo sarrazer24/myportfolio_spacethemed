@@ -3,7 +3,7 @@ import { motion } from "framer-motion";
 import { ExternalLink, Github } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
-import type { Project } from "./data/types";
+import type { Project } from "@/data/projects";
 
 type ProjectCardProps = {
   project: Project;

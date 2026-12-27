@@ -1,12 +1,8 @@
-import type { Metadata } from "next";
-
 import ProjectDetailView from "@/components/projects/ProjectDetailView";
-import { gensign } from "@/components/sections/projects/projectData";
+import { getProjectMetadata } from "@/lib/project-metadata";
+import { gensign } from "@/data/projects";
 
-export const metadata: Metadata = {
-  title: "GenSign - Khayra Sarra Zerguerras",
-  description: gensign.description,
-};
+export const metadata = getProjectMetadata(gensign);
 
 export default function GenSignPage() {
   return <ProjectDetailView project={gensign} />;
