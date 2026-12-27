@@ -15,7 +15,7 @@ const hasGithubLink = (project: Project) =>
 
 export function ProjectCard({ project, index = 0 }: ProjectCardProps) {
   const liveDemoLinks = project.links?.filter(
-    (link) => link.label.toLowerCase() === "live demo",
+    (link) => link.label.toLowerCase().includes("demo"),
   );
 
   return (
