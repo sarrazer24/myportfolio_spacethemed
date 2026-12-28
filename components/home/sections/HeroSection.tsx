@@ -24,15 +24,12 @@ export default function HeroSection() {
         </h1>
 
         <p className="mt-2 max-w-3xl text-sm leading-relaxed text-gray-600 dark:text-gray-300">
-          I’m an AI & Data Science Engineering student passionate about
-          exploring how AI systems work and how to make them more reliable
-          and secure. I’m particularly interested in LLMs, AI safety, and
-          the challenges of building trustworthy intelligent systems.
+          I’m an AI & Data Science Engineering student interested in AI safety,
+          LLM behavior, and mechanistic interpretability.
         </p>
 
-        <p className="mt-3 text-xs font-medium text-cocoa-700 dark:text-cocoa-400">
-          Open to research and internship opportunities in AI safety,
-          LLM security, and trustworthy AI.
+        <p className="mt-3 text-sm font-medium text-cocoa-700 dark:text-cocoa-400">
+          I’m seeking research and internship opportunities in AI security.
         </p>
 
         <div className="mt-4 flex flex-wrap gap-2">

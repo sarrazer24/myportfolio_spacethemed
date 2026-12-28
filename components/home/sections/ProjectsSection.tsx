@@ -56,8 +56,8 @@ export default function ProjectsSection() {
             className="rounded-xl border border-cocoa-700/15 bg-white/45 p-4 transition-colors hover:border-cocoa-500/50 hover:bg-white/70 dark:bg-white/[0.04] dark:hover:bg-white/[0.08]"
           >
             <h3 className="text-sm font-semibold text-gray-900">{project.title}</h3>
-            <p className="mt-2 text-xs leading-relaxed text-gray-600">{getCardDescription(project)}</p>
-            <p className="mt-3 text-[10px] font-semibold uppercase tracking-[0.12em] text-cocoa-600">
+            <p className="mt-1 text-sm leading-snug text-gray-600">{getCardDescription(project)}</p>
+            <p className="mt-2 text-[10px] font-semibold uppercase tracking-[0.12em] text-cocoa-600">
               {project.tags.slice(0, 3).join(" · ")}
             </p>
           </Link>

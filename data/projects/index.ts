@@ -11,7 +11,9 @@ export { arfa } from "./arfa";
 export { jobSkillsGapAnalysis } from "./job-skills-gap-analysis";
 export { indirectPromptInjection } from "./indirect-prompt-injection";
 export { reinsMini } from "./reins-mini";
+export { evolutionaryPromptOptimization } from "./evolutionary-prompt-optimization";
 
+import { evolutionaryPromptOptimization } from "./evolutionary-prompt-optimization";
 import { aiColorization } from "./ai-colorization";
 import { arfa } from "./arfa";
 import { bloomAndCare } from "./bloom-and-care";
@@ -28,6 +30,7 @@ import { reinsMini } from "./reins-mini";
 export const projects = [
   indirectPromptInjection,
   reinsMini,
+  evolutionaryPromptOptimization,
   gensign,
   deepGuard,
   smartNotesGenerator,
